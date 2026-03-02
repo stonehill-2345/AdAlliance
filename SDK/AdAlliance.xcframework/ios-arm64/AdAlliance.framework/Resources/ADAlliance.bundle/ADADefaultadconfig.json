@@ -1,0 +1,29 @@
+{
+    "dataVersion": "0",
+    "duringTime": 5,
+    "showTime":1,
+    "timesPerDay":-1,
+    "coldTimesPerDay": -1,
+    "hotTimesPerDay": -1,
+    "cooldown": 0,
+    "hotCooldown": 30,
+    "misChance": 0,
+    "timeoutConf": {
+        "server": 1000,
+        "baidu": 2000,
+        "csj": 3000,
+        "gdt": 3000,
+    },
+    "interstitialTimeoutConf": {
+        "origin": 3000,
+        "server": 600,
+        "csj": 1500,
+        "gdt": 1500,
+    },
+    "priority": [10002, 10009, 10001],
+    "prioritySequence": [1, 2, 3],
+    "interstitialPriority": [10009, 10012],
+    "interstitialPrioritySequence": [1, 2],
+    "interstitialUistyle": "1",
+}
+

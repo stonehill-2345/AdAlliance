@@ -1,0 +1,6 @@
+framework module AdAlliance {
+  umbrella header "AdAlliance-umbrella.h"
+
+  export *
+  module * { export * }
+}

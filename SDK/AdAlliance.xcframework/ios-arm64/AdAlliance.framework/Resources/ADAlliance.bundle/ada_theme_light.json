@@ -1,0 +1,27 @@
+{
+    "UIStatusBarStyle": "LightContent",
+    
+    "Global": {
+        
+        "mainTheme": "#3097fd",
+        
+        "alpha": {
+            "icon": 1.0,
+            "lightText": 1.0,
+            "background": 1.0,
+        },
+        
+        "textColor": {
+            "fill": "#ffffff",
+            "surroundTitle": "#222222",
+            "title": "#222222",
+            "primary": "#666666",
+            "secondary": "#999999",
+        },
+        
+        "viewColor": {
+            "foreground": "#ffffff",
+            "background": "#f1f2f6",
+        },
+    },
+}

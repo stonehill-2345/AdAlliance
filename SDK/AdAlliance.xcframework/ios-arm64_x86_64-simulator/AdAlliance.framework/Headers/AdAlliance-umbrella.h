@@ -1,0 +1,83 @@
+#ifdef __OBJC__
+#import <UIKit/UIKit.h>
+#else
+#ifndef FOUNDATION_EXPORT
+#if defined(__cplusplus)
+#define FOUNDATION_EXPORT extern "C"
+#else
+#define FOUNDATION_EXPORT extern
+#endif
+#endif
+#endif
+
+#import "ADAlliance.h"
+#import "ADABiddingConstants.h"
+#import "ADACache.h"
+#import "ADACommon.h"
+#import "ADAConstants.h"
+#import "ADADeviceInfo.h"
+#import "ADADownloader.h"
+#import "ADAllianceHelper.h"
+#import "ADALocation.h"
+#import "ADALogManager.h"
+#import "ADASystemInfoUtils.h"
+#import "ADAUserDefault.h"
+#import "ADAWebViewController.h"
+#import "ADABiddingCommon.h"
+#import "ADADataCenter.h"
+#import "ADAFileCache.h"
+#import "ADTRRSCenter.h"
+#import "NSDictionary+ADADictionary.h"
+#import "UIImage+ADACategory.h"
+#import "ADAKeychain.h"
+#import "ADAKeychainQuery.h"
+#import "ADANetWorkConfig.h"
+#import "ADANetworkManager.h"
+#import "ADARequestMgr.h"
+#import "ADARSA.h"
+#import "ADAInterstitialAlliance.h"
+#import "ADAInterstitialCommon.h"
+#import "ADAInterstitialConfig.h"
+#import "ADAInterstitialDelegate.h"
+#import "ADAInterstitialManager+Common.h"
+#import "ADAInterstitialManager.h"
+#import "ADABaseInterDelegate.h"
+#import "ADABaseInterstitial.h"
+#import "ADABidBaseInterDelegate.h"
+#import "ADABidCSJInterstitial.h"
+#import "ADABidServiceInterstitial.h"
+#import "ADACSJInterstitial.h"
+#import "ADAServiceInterstitial.h"
+#import "ADAModeTest.h"
+#import "ADBidTRRSModel.h"
+#import "ADAInterstitialBaseView.h"
+#import "ADAInterstitialBaseViewDelegate.h"
+#import "ADAInterstitialClientBaseView.h"
+#import "ADAInterstitialClientBoxStyleView.h"
+#import "ADAInterstitialClientIconStyleView.h"
+#import "ADAInterstitialClientImageTextStyleView.h"
+#import "ADAInterstitialCloseButton.h"
+#import "ADAInterstitialContainerView.h"
+#import "ADAInterstitialEdgeInsetLabel.h"
+#import "ADAInterstitialImageView.h"
+#import "ADAInterstitialServerBaseView.h"
+#import "ADAInterstitialServerBoxStyleView.h"
+#import "ADAInterstitialServerImageStyleView.h"
+#import "ADAInterstitialServerImageTextStyleView.h"
+#import "ADASplashAlliance.h"
+#import "ADABootAdManager.h"
+#import "ADACSJSplash.h"
+#import "ADACustomSplash.h"
+#import "ADASplashDelegate.h"
+#import "ADABidCSJSplash.h"
+#import "ADABidCustomSplash.h"
+#import "ADABidSplashDelegate.h"
+#import "ADAActionModel.h"
+#import "ADAConfigModel.h"
+#import "ADALaunchModel.h"
+#import "ADALaunchAdButton.h"
+#import "ADALaunchAdView.h"
+
+FOUNDATION_EXPORT double AdAllianceVersionNumber;
+FOUNDATION_EXPORT const unsigned char AdAllianceVersionString[];
+

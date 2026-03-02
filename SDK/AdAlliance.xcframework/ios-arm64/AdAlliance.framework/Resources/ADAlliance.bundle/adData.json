@@ -1,0 +1,424 @@
+{
+    "duringTime": 5,
+    "showTime": "1,2",
+    "timesPerDay": -1,
+    "timeout": 400,
+    "pullScreenStyle": 1,
+    "pullScreenLogoHeight": 110,
+    "pullScreenLogoIcon": "",
+    "coldTimesPerDay": -1,
+    "hotTimesPerDay": -1,
+    "cooldown": 0,
+    "hotCooldown": 60,
+    "misChance": 0,
+    "timeoutConf": {
+        "server": 2000,
+        "baidu": 2000,
+        "gdt": 3500,
+        "csj": 3500
+    },
+    "priority": [
+        10016,
+        10009,
+        10012
+    ],
+    "prioritySequence": [
+        1,
+        2,
+        3
+    ],
+    "baseAd": [
+        {
+            "adsenseid": "100015",
+            "dspid": 10000,
+            "impntid": 1,
+            "adid": 0,
+            "adTheme": 2,
+            "mType": 1,
+            "adBegin": "1601136000",
+            "adEnd": "1632499200",
+            "isDownload": 0,
+            "name": "天气ios主板-开屏-推啊",
+            "description": "",
+            "url": "https://engine.tuifish.com/index/activity?appKey=AcZca5ZTzv2cwJ6BsfqFTDj8785&adslotId=352358",
+            "isBaseAd": 1,
+            "canCache": 1,
+            "mid": 1,
+            "mList": [
+                "https://businessoss-test.2345cdn.net/eimg/202009/9c143fd570ad960abb6e78a51cf19af4.gif",
+                "https://businessoss-test.2345cdn.net/eimg/202009/2e134b63bc69d0ca3826f6a8651a43d4.gif"
+            ],
+            "lmlist": [],
+            "downloadUrl": "",
+            "deeplinkUrl": "",
+            "downloadAppPackage": "",
+            "downloadAppName": "",
+            "imptk": [],
+            "clicktk": []
+        },
+        {
+            "adsenseid": "100015",
+            "dspid": 10000,
+            "impntid": 1,
+            "adid": 0,
+            "adTheme": 2,
+            "mType": 1,
+            "adBegin": "1600963200",
+            "adEnd": "1601136000",
+            "isDownload": 0,
+            "name": "天气ios主版-开屏-京东",
+            "description": "",
+            "url": "https://pro.m.jd.com/mall/active/48ufsa1r298xmLTQegbHjpoM84LK/index.html",
+            "isBaseAd": 1,
+            "canCache": 1,
+            "mid": 1,
+            "mList": [
+                "https://businessoss-test.2345cdn.net/eimg/202009/9c143fd570ad960abb6e78a51cf19af4.gif",
+                "https://businessoss-test.2345cdn.net/eimg/202009/2e134b63bc69d0ca3826f6a8651a43d4.gif"
+            ],
+            "lmlist": [],
+            "downloadUrl": "",
+            "deeplinkUrl": "",
+            "downloadAppPackage": "",
+            "downloadAppName": "",
+            "imptk": [],
+            "clicktk": []
+        }
+    ],
+    "bdslotid": "7153316",
+    "gdtslotid": "8091510932907733",
+    "csjslotid": "887342648",
+    "unlockTimesPerDay": -1,
+    "unlockCooldown": 30,
+    "unlockThreshold": 30,
+    "unlockRatio": 100,
+    "unlockTerms": 1,
+    "unlockIsPullApp": 1,
+    "unlockPriority": [
+        10009,
+        10002
+    ],
+    "unlockPrioritySequence": [
+        1,
+        2
+    ],
+    "interstitialCsj2slotid": "",
+    "interstitialCsjslotid": "945542922",
+    "interstitialGdtslotid": "2091448042038545",
+    "interstitialTimeoutConf": {
+        "origin": 5000,
+        "server": 1500,
+        "gdt": 2500,
+        "csj": 2000
+    },
+    "useDynamicTemplate": 2,
+    "interstitialPriority": [
+        10010,
+        10031
+    ],
+    "interstitialPrioritySequence": [
+        1,
+        2
+    ],
+    "interstitialBaseAd": [
+        {
+            "adsenseid": "100889",
+            "dspid": 10000,
+            "impntid": 1,
+            "adid": 200929006,
+            "adTheme": 2,
+            "mType": 1,
+            "adBegin": 946659661,
+            "adEnd": 4102419661,
+            "name": "",
+            "description": "",
+            "isBaseAd": 1,
+            "canCache": 1,
+            "mid": 200929002,
+            "mList": [
+                "http://business.2345cdn.net/ssp/20200929/e7330e6f427ca24110881b6cfbdfceb9.gif"
+            ],
+            "lmlist": [],
+            "isDownload": 0,
+            "url": "http://www.baidu.com",
+            "downloadUrl": "",
+            "deeplinkUrl": "",
+            "downloadAppPackage": "",
+            "downloadAppName": "",
+            "adlogo": "",
+            "imptk": [
+                "https://guess.union2.50bang.org/trrs?device%5Bip%5D=172.17.97.10&device%5Boperator%5D=1&device%5Bimsi%5D=&device%5BromOsName%5D=&device%5BdeviceType%5D=1&device%5BwifiInfo%5D=&device%5Bbrand%5D=Apple&device%5Bimei%5D=&device%5Blon%5D=121.601051&device%5Bllt%5D=72.4&device%5Bosv%5D=12.4.8&device%5Bos%5D=iOS&device%5Bllp%5D=f&device%5Boem%5D=%E8%8B%B9%E6%9E%9C&device%5BopenUDID%5D=2a0d03de74166633e4d94b0c593e5f5f08958b65&device%5Borientation%5D=0&device%5Boaid%5D=&device%5Bidfv%5D=F1CA620D-AEB5-4D1D-9E60-CE7444352722&device%5Bheight%5D=667&device%5Bosid%5D=&device%5Bwidth%5D=375&device%5Bmodel%5D=iPhone+6&device%5BromOsVersion%5D=&device%5Bdensity%5D=326&device%5Bnetwork%5D=1&device%5BmacAddress%5D=&device%5BuserAgent%5D=Mozilla%2F5.0+%28iPhone%3B+CPU+iPhone+OS+12_4_8+like+Mac+OS+X%29+AppleWebKit%2F605.1.15+%28KHTML%2C+like+Gecko%29+Mobile%2F15E148&device%5Blat%5D=31.177599&device%5Bidfa%5D=CD12535C-D27E-4CAC-AB73-6EE94A960D0C&data%5Btype%5D=45&data%5Breqid%5D=__REQID__&data%5Badid%5D=200929006&data%5Bmid%5D=200929002&data%5Bi_sub%5D=10088901&acode=1"
+            ],
+            "clicktk": [
+                "https://guess.union2.50bang.org/trrs?device%5Bip%5D=172.17.97.10&device%5Boperator%5D=1&device%5Bimsi%5D=&device%5BromOsName%5D=&device%5BdeviceType%5D=1&device%5BwifiInfo%5D=&device%5Bbrand%5D=Apple&device%5Bimei%5D=&device%5Blon%5D=121.601051&device%5Bllt%5D=72.4&device%5Bosv%5D=12.4.8&device%5Bos%5D=iOS&device%5Bllp%5D=f&device%5Boem%5D=%E8%8B%B9%E6%9E%9C&device%5BopenUDID%5D=2a0d03de74166633e4d94b0c593e5f5f08958b65&device%5Borientation%5D=0&device%5Boaid%5D=&device%5Bidfv%5D=F1CA620D-AEB5-4D1D-9E60-CE7444352722&device%5Bheight%5D=667&device%5Bosid%5D=&device%5Bwidth%5D=375&device%5Bmodel%5D=iPhone+6&device%5BromOsVersion%5D=&device%5Bdensity%5D=326&device%5Bnetwork%5D=1&device%5BmacAddress%5D=&device%5BuserAgent%5D=Mozilla%2F5.0+%28iPhone%3B+CPU+iPhone+OS+12_4_8+like+Mac+OS+X%29+AppleWebKit%2F605.1.15+%28KHTML%2C+like+Gecko%29+Mobile%2F15E148&device%5Blat%5D=31.177599&device%5Bidfa%5D=CD12535C-D27E-4CAC-AB73-6EE94A960D0C&data%5Btype%5D=45&data%5Breqid%5D=__REQID__&data%5Badid%5D=200929006&data%5Bmid%5D=200929002&data%5Bi_sub%5D=10088901&acode=2"
+            ],
+            "dclicktk": [
+                "https://guess.union2.50bang.org/trrs?device%5Bip%5D=172.17.97.10&device%5Boperator%5D=1&device%5Bimsi%5D=&device%5BromOsName%5D=&device%5BdeviceType%5D=1&device%5BwifiInfo%5D=&device%5Bbrand%5D=Apple&device%5Bimei%5D=&device%5Blon%5D=121.601051&device%5Bllt%5D=72.4&device%5Bosv%5D=12.4.8&device%5Bos%5D=iOS&device%5Bllp%5D=f&device%5Boem%5D=%E8%8B%B9%E6%9E%9C&device%5BopenUDID%5D=2a0d03de74166633e4d94b0c593e5f5f08958b65&device%5Borientation%5D=0&device%5Boaid%5D=&device%5Bidfv%5D=F1CA620D-AEB5-4D1D-9E60-CE7444352722&device%5Bheight%5D=667&device%5Bosid%5D=&device%5Bwidth%5D=375&device%5Bmodel%5D=iPhone+6&device%5BromOsVersion%5D=&device%5Bdensity%5D=326&device%5Bnetwork%5D=1&device%5BmacAddress%5D=&device%5BuserAgent%5D=Mozilla%2F5.0+%28iPhone%3B+CPU+iPhone+OS+12_4_8+like+Mac+OS+X%29+AppleWebKit%2F605.1.15+%28KHTML%2C+like+Gecko%29+Mobile%2F15E148&device%5Blat%5D=31.177599&device%5Bidfa%5D=CD12535C-D27E-4CAC-AB73-6EE94A960D0C&data%5Btype%5D=45&data%5Breqid%5D=__REQID__&data%5Badid%5D=200929006&data%5Bmid%5D=200929002&data%5Bi_sub%5D=10088901&acode=3"
+            ],
+            "dstarttk": [
+                "https://guess.union2.50bang.org/trrs?device%5Bip%5D=172.17.97.10&device%5Boperator%5D=1&device%5Bimsi%5D=&device%5BromOsName%5D=&device%5BdeviceType%5D=1&device%5BwifiInfo%5D=&device%5Bbrand%5D=Apple&device%5Bimei%5D=&device%5Blon%5D=121.601051&device%5Bllt%5D=72.4&device%5Bosv%5D=12.4.8&device%5Bos%5D=iOS&device%5Bllp%5D=f&device%5Boem%5D=%E8%8B%B9%E6%9E%9C&device%5BopenUDID%5D=2a0d03de74166633e4d94b0c593e5f5f08958b65&device%5Borientation%5D=0&device%5Boaid%5D=&device%5Bidfv%5D=F1CA620D-AEB5-4D1D-9E60-CE7444352722&device%5Bheight%5D=667&device%5Bosid%5D=&device%5Bwidth%5D=375&device%5Bmodel%5D=iPhone+6&device%5BromOsVersion%5D=&device%5Bdensity%5D=326&device%5Bnetwork%5D=1&device%5BmacAddress%5D=&device%5BuserAgent%5D=Mozilla%2F5.0+%28iPhone%3B+CPU+iPhone+OS+12_4_8+like+Mac+OS+X%29+AppleWebKit%2F605.1.15+%28KHTML%2C+like+Gecko%29+Mobile%2F15E148&device%5Blat%5D=31.177599&device%5Bidfa%5D=CD12535C-D27E-4CAC-AB73-6EE94A960D0C&data%5Btype%5D=45&data%5Breqid%5D=__REQID__&data%5Badid%5D=200929006&data%5Bmid%5D=200929002&data%5Bi_sub%5D=10088901&acode=4"
+            ],
+            "dfinishtk": [
+                "https://guess.union2.50bang.org/trrs?device%5Bip%5D=172.17.97.10&device%5Boperator%5D=1&device%5Bimsi%5D=&device%5BromOsName%5D=&device%5BdeviceType%5D=1&device%5BwifiInfo%5D=&device%5Bbrand%5D=Apple&device%5Bimei%5D=&device%5Blon%5D=121.601051&device%5Bllt%5D=72.4&device%5Bosv%5D=12.4.8&device%5Bos%5D=iOS&device%5Bllp%5D=f&device%5Boem%5D=%E8%8B%B9%E6%9E%9C&device%5BopenUDID%5D=2a0d03de74166633e4d94b0c593e5f5f08958b65&device%5Borientation%5D=0&device%5Boaid%5D=&device%5Bidfv%5D=F1CA620D-AEB5-4D1D-9E60-CE7444352722&device%5Bheight%5D=667&device%5Bosid%5D=&device%5Bwidth%5D=375&device%5Bmodel%5D=iPhone+6&device%5BromOsVersion%5D=&device%5Bdensity%5D=326&device%5Bnetwork%5D=1&device%5BmacAddress%5D=&device%5BuserAgent%5D=Mozilla%2F5.0+%28iPhone%3B+CPU+iPhone+OS+12_4_8+like+Mac+OS+X%29+AppleWebKit%2F605.1.15+%28KHTML%2C+like+Gecko%29+Mobile%2F15E148&device%5Blat%5D=31.177599&device%5Bidfa%5D=CD12535C-D27E-4CAC-AB73-6EE94A960D0C&data%5Btype%5D=45&data%5Breqid%5D=__REQID__&data%5Badid%5D=200929006&data%5Bmid%5D=200929002&data%5Bi_sub%5D=10088901&acode=5"
+            ],
+            "dstartinstalltk": [
+                "https://guess.union2.50bang.org/trrs?device%5Bip%5D=172.17.97.10&device%5Boperator%5D=1&device%5Bimsi%5D=&device%5BromOsName%5D=&device%5BdeviceType%5D=1&device%5BwifiInfo%5D=&device%5Bbrand%5D=Apple&device%5Bimei%5D=&device%5Blon%5D=121.601051&device%5Bllt%5D=72.4&device%5Bosv%5D=12.4.8&device%5Bos%5D=iOS&device%5Bllp%5D=f&device%5Boem%5D=%E8%8B%B9%E6%9E%9C&device%5BopenUDID%5D=2a0d03de74166633e4d94b0c593e5f5f08958b65&device%5Borientation%5D=0&device%5Boaid%5D=&device%5Bidfv%5D=F1CA620D-AEB5-4D1D-9E60-CE7444352722&device%5Bheight%5D=667&device%5Bosid%5D=&device%5Bwidth%5D=375&device%5Bmodel%5D=iPhone+6&device%5BromOsVersion%5D=&device%5Bdensity%5D=326&device%5Bnetwork%5D=1&device%5BmacAddress%5D=&device%5BuserAgent%5D=Mozilla%2F5.0+%28iPhone%3B+CPU+iPhone+OS+12_4_8+like+Mac+OS+X%29+AppleWebKit%2F605.1.15+%28KHTML%2C+like+Gecko%29+Mobile%2F15E148&device%5Blat%5D=31.177599&device%5Bidfa%5D=CD12535C-D27E-4CAC-AB73-6EE94A960D0C&data%5Btype%5D=45&data%5Breqid%5D=__REQID__&data%5Badid%5D=200929006&data%5Bmid%5D=200929002&data%5Bi_sub%5D=10088901&acode=6"
+            ],
+            "dinstalltk": [
+                "https://guess.union2.50bang.org/trrs?device%5Bip%5D=172.17.97.10&device%5Boperator%5D=1&device%5Bimsi%5D=&device%5BromOsName%5D=&device%5BdeviceType%5D=1&device%5BwifiInfo%5D=&device%5Bbrand%5D=Apple&device%5Bimei%5D=&device%5Blon%5D=121.601051&device%5Bllt%5D=72.4&device%5Bosv%5D=12.4.8&device%5Bos%5D=iOS&device%5Bllp%5D=f&device%5Boem%5D=%E8%8B%B9%E6%9E%9C&device%5BopenUDID%5D=2a0d03de74166633e4d94b0c593e5f5f08958b65&device%5Borientation%5D=0&device%5Boaid%5D=&device%5Bidfv%5D=F1CA620D-AEB5-4D1D-9E60-CE7444352722&device%5Bheight%5D=667&device%5Bosid%5D=&device%5Bwidth%5D=375&device%5Bmodel%5D=iPhone+6&device%5BromOsVersion%5D=&device%5Bdensity%5D=326&device%5Bnetwork%5D=1&device%5BmacAddress%5D=&device%5BuserAgent%5D=Mozilla%2F5.0+%28iPhone%3B+CPU+iPhone+OS+12_4_8+like+Mac+OS+X%29+AppleWebKit%2F605.1.15+%28KHTML%2C+like+Gecko%29+Mobile%2F15E148&device%5Blat%5D=31.177599&device%5Bidfa%5D=CD12535C-D27E-4CAC-AB73-6EE94A960D0C&data%5Btype%5D=45&data%5Breqid%5D=__REQID__&data%5Badid%5D=200929006&data%5Bmid%5D=200929002&data%5Bi_sub%5D=10088901&acode=7"
+            ],
+            "deeplinktk": [
+                "https://guess.union2.50bang.org/trrs?device%5Bip%5D=172.17.97.10&device%5Boperator%5D=1&device%5Bimsi%5D=&device%5BromOsName%5D=&device%5BdeviceType%5D=1&device%5BwifiInfo%5D=&device%5Bbrand%5D=Apple&device%5Bimei%5D=&device%5Blon%5D=121.601051&device%5Bllt%5D=72.4&device%5Bosv%5D=12.4.8&device%5Bos%5D=iOS&device%5Bllp%5D=f&device%5Boem%5D=%E8%8B%B9%E6%9E%9C&device%5BopenUDID%5D=2a0d03de74166633e4d94b0c593e5f5f08958b65&device%5Borientation%5D=0&device%5Boaid%5D=&device%5Bidfv%5D=F1CA620D-AEB5-4D1D-9E60-CE7444352722&device%5Bheight%5D=667&device%5Bosid%5D=&device%5Bwidth%5D=375&device%5Bmodel%5D=iPhone+6&device%5BromOsVersion%5D=&device%5Bdensity%5D=326&device%5Bnetwork%5D=1&device%5BmacAddress%5D=&device%5BuserAgent%5D=Mozilla%2F5.0+%28iPhone%3B+CPU+iPhone+OS+12_4_8+like+Mac+OS+X%29+AppleWebKit%2F605.1.15+%28KHTML%2C+like+Gecko%29+Mobile%2F15E148&device%5Blat%5D=31.177599&device%5Bidfa%5D=CD12535C-D27E-4CAC-AB73-6EE94A960D0C&data%5Btype%5D=45&data%5Breqid%5D=__REQID__&data%5Badid%5D=200929006&data%5Bmid%5D=200929002&data%5Bi_sub%5D=10088901&acode=8"
+            ],
+            "deeplinkfailedtk": [
+                "https://guess.union2.50bang.org/trrs?device%5Bip%5D=172.17.97.10&device%5Boperator%5D=1&device%5Bimsi%5D=&device%5BromOsName%5D=&device%5BdeviceType%5D=1&device%5BwifiInfo%5D=&device%5Bbrand%5D=Apple&device%5Bimei%5D=&device%5Blon%5D=121.601051&device%5Bllt%5D=72.4&device%5Bosv%5D=12.4.8&device%5Bos%5D=iOS&device%5Bllp%5D=f&device%5Boem%5D=%E8%8B%B9%E6%9E%9C&device%5BopenUDID%5D=2a0d03de74166633e4d94b0c593e5f5f08958b65&device%5Borientation%5D=0&device%5Boaid%5D=&device%5Bidfv%5D=F1CA620D-AEB5-4D1D-9E60-CE7444352722&device%5Bheight%5D=667&device%5Bosid%5D=&device%5Bwidth%5D=375&device%5Bmodel%5D=iPhone+6&device%5BromOsVersion%5D=&device%5Bdensity%5D=326&device%5Bnetwork%5D=1&device%5BmacAddress%5D=&device%5BuserAgent%5D=Mozilla%2F5.0+%28iPhone%3B+CPU+iPhone+OS+12_4_8+like+Mac+OS+X%29+AppleWebKit%2F605.1.15+%28KHTML%2C+like+Gecko%29+Mobile%2F15E148&device%5Blat%5D=31.177599&device%5Bidfa%5D=CD12535C-D27E-4CAC-AB73-6EE94A960D0C&data%5Btype%5D=45&data%5Breqid%5D=__REQID__&data%5Badid%5D=200929006&data%5Bmid%5D=200929002&data%5Bi_sub%5D=10088901&acode=9"
+            ],
+            "installedtk": [
+                "https://guess.union2.50bang.org/trrs?device%5Bip%5D=172.17.97.10&device%5Boperator%5D=1&device%5Bimsi%5D=&device%5BromOsName%5D=&device%5BdeviceType%5D=1&device%5BwifiInfo%5D=&device%5Bbrand%5D=Apple&device%5Bimei%5D=&device%5Blon%5D=121.601051&device%5Bllt%5D=72.4&device%5Bosv%5D=12.4.8&device%5Bos%5D=iOS&device%5Bllp%5D=f&device%5Boem%5D=%E8%8B%B9%E6%9E%9C&device%5BopenUDID%5D=2a0d03de74166633e4d94b0c593e5f5f08958b65&device%5Borientation%5D=0&device%5Boaid%5D=&device%5Bidfv%5D=F1CA620D-AEB5-4D1D-9E60-CE7444352722&device%5Bheight%5D=667&device%5Bosid%5D=&device%5Bwidth%5D=375&device%5Bmodel%5D=iPhone+6&device%5BromOsVersion%5D=&device%5Bdensity%5D=326&device%5Bnetwork%5D=1&device%5BmacAddress%5D=&device%5BuserAgent%5D=Mozilla%2F5.0+%28iPhone%3B+CPU+iPhone+OS+12_4_8+like+Mac+OS+X%29+AppleWebKit%2F605.1.15+%28KHTML%2C+like+Gecko%29+Mobile%2F15E148&device%5Blat%5D=31.177599&device%5Bidfa%5D=CD12535C-D27E-4CAC-AB73-6EE94A960D0C&data%5Btype%5D=45&data%5Breqid%5D=__REQID__&data%5Badid%5D=200929006&data%5Bmid%5D=200929002&data%5Bi_sub%5D=10088901&acode=10"
+            ],
+            "uninstalledtk": [
+                "https://guess.union2.50bang.org/trrs?device%5Bip%5D=172.17.97.10&device%5Boperator%5D=1&device%5Bimsi%5D=&device%5BromOsName%5D=&device%5BdeviceType%5D=1&device%5BwifiInfo%5D=&device%5Bbrand%5D=Apple&device%5Bimei%5D=&device%5Blon%5D=121.601051&device%5Bllt%5D=72.4&device%5Bosv%5D=12.4.8&device%5Bos%5D=iOS&device%5Bllp%5D=f&device%5Boem%5D=%E8%8B%B9%E6%9E%9C&device%5BopenUDID%5D=2a0d03de74166633e4d94b0c593e5f5f08958b65&device%5Borientation%5D=0&device%5Boaid%5D=&device%5Bidfv%5D=F1CA620D-AEB5-4D1D-9E60-CE7444352722&device%5Bheight%5D=667&device%5Bosid%5D=&device%5Bwidth%5D=375&device%5Bmodel%5D=iPhone+6&device%5BromOsVersion%5D=&device%5Bdensity%5D=326&device%5Bnetwork%5D=1&device%5BmacAddress%5D=&device%5BuserAgent%5D=Mozilla%2F5.0+%28iPhone%3B+CPU+iPhone+OS+12_4_8+like+Mac+OS+X%29+AppleWebKit%2F605.1.15+%28KHTML%2C+like+Gecko%29+Mobile%2F15E148&device%5Blat%5D=31.177599&device%5Bidfa%5D=CD12535C-D27E-4CAC-AB73-6EE94A960D0C&data%5Btype%5D=45&data%5Breqid%5D=__REQID__&data%5Badid%5D=200929006&data%5Bmid%5D=200929002&data%5Bi_sub%5D=10088901&acode=11"
+            ]
+        }
+    ],
+    "interstitialUistyle": "1",
+    "envelopeConf": {
+        "isInterstitialEnvelope": 0,
+        "envelopeMlist": [],
+        "envelopeLmlist": [],
+        "envelopeUrl": "",
+        "envelopeDeeplinkUrl": "",
+        "envelopeTimesPerDay": 1,
+        "envelopeBlacklistDspid": []
+    },
+    "splashBidding": {
+        "biddingtype": "2",
+        "biddingtimeout": "2500",
+        "biddingchannellist": {
+            "biddingchannelid": "10012,10016,10009",
+            "biddingprice": "350,250,110",
+            "biddingpremiumlist": [
+                {
+                    "biddingchannelid": "10012",
+                    "premiumlist": [
+                        {
+                            "biddingpricerange": "100,300",
+                            "biddingpremium": "80"
+                        },
+                        {
+                            "biddingpricerange": "301,500",
+                            "biddingpremium": "50"
+                        },
+                        {
+                            "biddingpricerange": "501,1000",
+                            "biddingpremium": "110"
+                        }
+                    ]
+                },
+                {
+                    "biddingchannelid": "10016",
+                    "premiumlist": [
+                        {
+                            "biddingpricerange": "200,300",
+                            "biddingpremium": "90"
+                        },
+                        {
+                            "biddingpricerange": "301,500",
+                            "biddingpremium": "30"
+                        },
+                        {
+                            "biddingpricerange": "501,600",
+                            "biddingpremium": "100"
+                        }
+                    ]
+                },
+                {
+                    "biddingchannelid": "10009",
+                    "premiumlist": [
+                        {
+                            "biddingpricerange": "100,200",
+                            "biddingpremium": "120"
+                        },
+                        {
+                            "biddingpricerange": "201,500",
+                            "biddingpremium": "80"
+                        },
+                        {
+                            "biddingpricerange": "501,700",
+                            "biddingpremium": "20"
+                        }
+                    ]
+                }
+            ],
+            "biddingratelist": [
+                {
+                    "biddingchannelid": "10012",
+                    "gratelist": [
+                        {
+                            "biddingpricerange": "100,300",
+                            "biddingrate": "0"
+                        },
+                        {
+                            "biddingpricerange": "301,500",
+                            "biddingrate": "50"
+                        },
+                        {
+                            "biddingpricerange": "501,1000",
+                            "biddingrate": "100"
+                        }
+                    ]
+                },
+                {
+                    "biddingchannelid": "10016",
+                    "gratelist": [
+                        {
+                            "biddingpricerange": "200,300",
+                            "biddingrate": "0"
+                        },
+                        {
+                            "biddingpricerange": "301,500",
+                            "biddingrate": "30"
+                        },
+                        {
+                            "biddingpricerange": "501,600",
+                            "biddingrate": "100"
+                        }
+                    ]
+                },
+                {
+                    "biddingchannelid": "10009",
+                    "gratelist": [
+                        {
+                            "biddingpricerange": "100,200",
+                            "biddingrate": "100"
+                        },
+                        {
+                            "biddingpricerange": "201,500",
+                            "biddingrate": "80"
+                        },
+                        {
+                            "biddingpricerange": "501,700",
+                            "biddingrate": "0"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    "interstitialBidding": {
+        "biddingtype": "2",
+        "biddingtimeout": "2500",
+        "biddingchannellist": {
+            "biddingchannelid": "10012,10016,10009",
+            "biddingprice": "350,250,110",
+            "biddingpremiumlist": [
+                {
+                    "biddingchannelid": "10012",
+                    "premiumlist": [
+                        {
+                            "biddingpricerange": "100,300",
+                            "biddingpremium": "80"
+                        },
+                        {
+                            "biddingpricerange": "301,500",
+                            "biddingpremium": "50"
+                        },
+                        {
+                            "biddingpricerange": "501,1000",
+                            "biddingpremium": "110"
+                        }
+                    ]
+                },
+                {
+                    "biddingchannelid": "10016",
+                    "premiumlist": [
+                        {
+                            "biddingpricerange": "200,300",
+                            "biddingpremium": "90"
+                        },
+                        {
+                            "biddingpricerange": "301,500",
+                            "biddingpremium": "30"
+                        },
+                        {
+                            "biddingpricerange": "501,600",
+                            "biddingpremium": "100"
+                        }
+                    ]
+                },
+                {
+                    "biddingchannelid": "10009",
+                    "premiumlist": [
+                        {
+                            "biddingpricerange": "100,200",
+                            "biddingpremium": "120"
+                        },
+                        {
+                            "biddingpricerange": "201,500",
+                            "biddingpremium": "80"
+                        },
+                        {
+                            "biddingpricerange": "501,700",
+                            "biddingpremium": "20"
+                        }
+                    ]
+                }
+            ],
+            "biddingratelist": [
+                {
+                    "biddingchannelid": "10012",
+                    "gratelist": [
+                        {
+                            "biddingpricerange": "100,300",
+                            "biddingrate": "0"
+                        },
+                        {
+                            "biddingpricerange": "301,500",
+                            "biddingrate": "50"
+                        },
+                        {
+                            "biddingpricerange": "501,1000",
+                            "biddingrate": "100"
+                        }
+                    ]
+                },
+                {
+                    "biddingchannelid": "10016",
+                    "gratelist": [
+                        {
+                            "biddingpricerange": "200,300",
+                            "biddingrate": "0"
+                        },
+                        {
+                            "biddingpricerange": "301,500",
+                            "biddingrate": "30"
+                        },
+                        {
+                            "biddingpricerange": "501,600",
+                            "biddingrate": "100"
+                        }
+                    ]
+                },
+                {
+                    "biddingchannelid": "10009",
+                    "gratelist": [
+                        {
+                            "biddingpricerange": "100,200",
+                            "biddingrate": "100"
+                        },
+                        {
+                            "biddingpricerange": "201,500",
+                            "biddingrate": "80"
+                        },
+                        {
+                            "biddingpricerange": "501,700",
+                            "biddingrate": "0"
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    "isBaseAdCovered": 1,
+    "dataVersion": "5518c9854aa95bdf648ecf20edd71bf4"
+}

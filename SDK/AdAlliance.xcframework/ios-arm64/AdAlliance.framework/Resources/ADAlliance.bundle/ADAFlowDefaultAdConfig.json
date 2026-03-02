@@ -1,0 +1,26 @@
+{
+    "dataVersion": "0",
+    "timeoutConf": [
+        {
+            "adSource": "baidu",
+            "timeout": 2000
+        },
+        {
+            "adSource": "csj",
+            "timeout": 2000
+        },
+        {
+            "adSource": "gdt",
+            "timeout": 2000
+        },
+        {
+            "adSource": "origin",
+            "timeout": 10000
+        },
+        {
+            "adSource": "server",
+            "timeout": 10000
+        }
+    ]
+}
+
